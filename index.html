@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー | Screenshot Splitter</title>
+<style>
+  :root { --navy:#0f2b46; --orange:#e8621a; --text:#21303f; --muted:#6b7a89; --border:#e2e8f0; --bg:#f7f9fb; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",sans-serif;
+    line-height:1.85; font-size:16px; }
+  .wrap { max-width:760px; margin:0 auto; padding:0 20px 80px; }
+  header { background:var(--navy); color:#fff; padding:36px 20px; margin-bottom:36px; }
+  header .inner { max-width:760px; margin:0 auto; }
+  header h1 { margin:0; font-size:24px; letter-spacing:.01em; }
+  header .app { color:var(--orange); font-weight:700; }
+  header .meta { margin-top:10px; font-size:13px; color:#a9c1d6; }
+  h2 { font-size:19px; margin:38px 0 12px; padding-bottom:8px; border-bottom:2px solid var(--border); }
+  h3 { font-size:16px; margin:22px 0 6px; }
+  p, li { color:var(--text); }
+  ul { padding-left:1.3em; }
+  li { margin:6px 0; }
+  .lead { background:#fff; border:1px solid var(--border); border-left:4px solid var(--orange);
+    border-radius:8px; padding:16px 18px; font-weight:600; }
+  table { width:100%; border-collapse:collapse; margin:12px 0; font-size:14px; background:#fff; }
+  th, td { border:1px solid var(--border); padding:9px 11px; text-align:left; vertical-align:top; }
+  th { background:#eef3f7; width:34%; }
+  code { background:#eef3f7; padding:1px 6px; border-radius:4px; font-size:13px; }
+  a { color:var(--orange); }
+  .en { margin-top:60px; padding-top:8px; border-top:1px dashed var(--border); color:#3a4b5c; }
+  .en h2 { border-bottom-color:var(--border); }
+  footer { max-width:760px; margin:48px auto 0; padding:0 20px; font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="inner">
+    <h1>プライバシーポリシー</h1>
+    <div class="app">Screenshot Splitter — 縦横比分割スクリーンショット</div>
+    <div class="meta">最終更新日：2026年7月3日</div>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="lead">本拡張機能「Screenshot Splitter」は、利用者の個人情報・閲覧履歴・スクリーンショット画像を含む一切のデータを、収集・外部送信・第三者提供しません。すべての処理はお使いのブラウザ内（お使いの端末上）で完結します。</p>
+
+  <h2>1. 収集する情報</h2>
+  <p>本拡張機能は、利用者から次のいずれのデータも<strong>収集しません</strong>。</p>
+  <ul>
+    <li>氏名・メールアドレス・アカウント等の個人を特定できる情報</li>
+    <li>閲覧したウェブサイトのURLや閲覧履歴</li>
+    <li>撮影・生成したスクリーンショット画像</li>
+    <li>位置情報、端末識別子、その他のトラッキング情報</li>
+  </ul>
+  <p>本拡張機能は、解析ツール（Google Analytics 等）、広告SDK、外部トラッキング、Cookieのいずれも使用しません。</p>
+
+  <h2>2. スクリーンショットの取り扱い</h2>
+  <p>キャプチャした画像の取得・分割・エンコード・保存は、すべてお使いのブラウザ内で行われます。画像が当社や第三者のサーバーへ送信・アップロードされることは一切ありません。生成された画像は、利用者自身の操作によって利用者の端末へダウンロード保存されるのみです。</p>
+
+  <h2>3. ローカルに保存される設定</h2>
+  <p>利用者が選んだ設定（分割方式・縦横比・出力形式など）を、利便性のためブラウザの <code>localStorage</code> に保存します。この情報は<strong>お使いの端末内にのみ</strong>保存され、外部へ送信されることはありません。拡張機能を削除すれば消去されます。</p>
+
+  <h2>4. 権限の利用目的</h2>
+  <table>
+    <tr><th>権限</th><td>利用目的</td></tr>
+    <tr><th><code>activeTab</code></th><td>利用者が「キャプチャ開始」を押したとき、現在アクティブなタブの表示内容を撮影するため。</td></tr>
+    <tr><th><code>scripting</code></th><td>ページの高さ・幅の計測、および撮影のためのスクロール制御を行うため。</td></tr>
+    <tr><th><code>downloads</code></th><td>生成した画像・ZIPファイルを利用者の端末に保存するため。</td></tr>
+    <tr><th><code>debugger</code>（任意）</th><td>フルページキャプチャ機能で使用します。利用者が明示的に許可した場合のみ有効になり、撮影目的以外には使用しません。</td></tr>
+  </table>
+  <p>いずれの権限も、上記の機能提供のためだけに使用し、データの収集・送信には使用しません。</p>
+
+  <h2>5. 第三者への提供</h2>
+  <p>収集するデータがないため、第三者へ提供・販売するデータもありません。本拡張機能内には運営会社ウェブサイト（<a href="https://3pt.co.jp" target="_blank" rel="noopener">3pt.co.jp</a>）へのリンクを設置していますが、リンクをクリックした場合にのみ当該サイトへ遷移します。リンク先での取り扱いは、遷移先サイトのプライバシーポリシーに従います。</p>
+
+  <h2>6. 本ポリシーの変更</h2>
+  <p>本ポリシーは、機能追加や法令の変更に応じて改定することがあります。重要な変更がある場合は、本ページの更新をもって周知します。</p>
+
+  <h2>7. お問い合わせ</h2>
+  <p>本拡張機能およびプライバシーに関するお問い合わせ先：</p>
+  <ul>
+    <li>株式会社サードパーティートラスト</li>
+    <li>メール：<a href="mailto:uemura@3pt.co.jp">uemura@3pt.co.jp</a></li>
+    <li>ウェブ：<a href="https://3pt.co.jp" target="_blank" rel="noopener">https://3pt.co.jp</a></li>
+  </ul>
+
+  <!-- ============ English ============ -->
+  <div class="en">
+    <h2>Privacy Policy (English)</h2>
+    <p><strong>Screenshot Splitter</strong> does not collect, transmit, or share any user data, including personal information, browsing history, or screenshot images. All processing happens entirely within your browser, on your own device.</p>
+    <h3>Data we collect</h3>
+    <p>None. This extension does not collect personally identifiable information, browsing history, captured images, location, or device identifiers. It uses no analytics, advertising SDKs, trackers, or cookies.</p>
+    <h3>Screenshots</h3>
+    <p>Capturing, splitting, encoding, and saving images all occur locally in your browser. No image is ever sent to our servers or any third party. Generated files are saved to your device only, by your own action.</p>
+    <h3>Local settings</h3>
+    <p>Your chosen settings (split mode, aspect ratio, output format, etc.) are stored locally in the browser's <code>localStorage</code> for convenience. They never leave your device and are removed when you uninstall the extension.</p>
+    <h3>Permissions</h3>
+    <ul>
+      <li><code>activeTab</code> — capture the current tab's content when you click "Start capture".</li>
+      <li><code>scripting</code> — measure page dimensions and control scrolling for capture.</li>
+      <li><code>downloads</code> — save generated images / ZIP files to your device.</li>
+      <li><code>debugger</code> (optional) — used only for full-page capture, and only if you explicitly grant it.</li>
+    </ul>
+    <p>These permissions are used solely to provide the above features, never to collect or transmit data.</p>
+    <h3>Third parties &amp; changes</h3>
+    <p>We share no data because we collect none. The extension includes a link to <a href="https://3pt.co.jp" target="_blank" rel="noopener">3pt.co.jp</a>, which opens only if you click it. We may update this policy; material changes will be reflected on this page.</p>
+    <h3>Contact</h3>
+    <p>Third Party Trust, Inc. — <a href="mailto:uemura@3pt.co.jp">uemura@3pt.co.jp</a></p>
+  </div>
+</div>
+
+<footer>© 2026 株式会社サードパーティートラスト (Third Party Trust, Inc.)</footer>
+</body>
+</html>
